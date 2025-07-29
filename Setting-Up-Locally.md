@@ -15,6 +15,7 @@
 ```shell
 pnpm install
 pnpm tauri dev
+# pnpm tauri android dev
 ```
 
 ## Configuring Android

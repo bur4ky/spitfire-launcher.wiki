@@ -1,21 +1,18 @@
 ## Prerequisites
 
-1. **Install Node.js**
-    - Download from [nodejs.org](https://nodejs.org)
-2. **Install PNPM**
-    - Run the following command in your terminal:
-        ```sh
-        npm install -g pnpm
-        ```
+1. **Install Bun**
+    - Windows: `powershell -c "irm bun.sh/install.ps1 | iex"`
+    - Linux & macOS: `curl -fsSL https://bun.sh/install | bash`
+
 3. **Setup Tauri**
     - See their guide [here](https://v2.tauri.app/start/prerequisites).
 
 ## Running the App
 
 ```shell
-pnpm install
-pnpm tauri dev
-# pnpm tauri android dev
+bun install
+bun tauri dev
+# bun tauri android dev
 ```
 
 ## Configuring Android
